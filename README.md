@@ -22,9 +22,9 @@ El proyecto **ganó concursos y una beca**, y salió en medios locales y naciona
 
 ## Capturas
 
-| Bienvenida |
-|---|
-| <img src="docs/capturas/silfy-1.png" width="240" alt="Bienvenida"> |
+| Bienvenida | Explorar | Museo | Mapa |
+|---|---|---|---|
+| <img src="docs/capturas/silfy-1.png" width="240" alt="Bienvenida"> | <img src="docs/capturas/silfy-2.png" width="240" alt="Explorar"> | <img src="docs/capturas/silfy-3.png" width="240" alt="Museo"> | <img src="docs/capturas/silfy-4.png" width="240" alt="Mapa"> |
 
 ## Tecnologías
 
