@@ -18,6 +18,14 @@ if (keystorePropertiesFile.exists()) {
     keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
 }
 
+// La clave de Google Maps vive en android/local.properties (ignorado por git):
+// MAPS_API_KEY=tu_clave
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file("local.properties")
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader("UTF-8") { localProperties.load(it) }
+}
+
 android {
     namespace = "video.mondragon.app_san_ignacio"
     compileSdk = 35
@@ -41,6 +49,8 @@ android {
 
         // ✅ Evita crasheos en algunos dispositivos al usar WebView o plugins nativos
         multiDexEnabled true
+
+        manifestPlaceholders += [MAPS_API_KEY: localProperties.getProperty("MAPS_API_KEY", "")]
     }
 
     signingConfigs {
