@@ -4,6 +4,8 @@
 
 **SILFY** es la primera aplicación móvil gratuita y sin anuncios dedicada al turismo seguro y sostenible en la provincia de **San Ignacio (Cajamarca, Perú)**. La crearon estudiantes de la zona para dar a conocer su provincia: reúne mapas interactivos, hoteles, restaurantes, platos típicos y lugares turísticos, y tiene un museo en realidad aumentada.
 
+> 📅 **Hecha entre abril y agosto de 2025**, programada a mano. Era una época en que la IA recién empezaba a ser una herramienta útil (2023-2025) y el *vibe coding* todavía no era una forma común de programar. Todo el código lo escribí yo mientras aprendía Flutter.
+
 El proyecto **ganó concursos y una beca**, y salió en medios locales y nacionales (ver [Prensa](#prensa)).
 
 <a href="https://play.google.com/store/apps/details?id=video.mondragon.app_san_ignacio"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="Disponible en Google Play" height="80"></a>
@@ -20,7 +22,9 @@ El proyecto **ganó concursos y una beca**, y salió en medios locales y naciona
 
 ## Capturas
 
-Las capturas de la app están en su ficha de [Google Play](https://play.google.com/store/apps/details?id=video.mondragon.app_san_ignacio).
+| Bienvenida |
+|---|
+| <img src="docs/capturas/silfy-1.png" width="240" alt="Bienvenida"> |
 
 ## Tecnologías
 
